@@ -1,4 +1,4 @@
-# Git demo project
+# Git demo Project, test
 
 Demo project for the Git course. This will be great!
 
